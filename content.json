@@ -1,0 +1,48 @@
+{
+  "site": {
+    "gymName": "FITNESS FIRST GYM",
+    "tagline": "Train like it matters.",
+    "phone": "01850089784",
+    "email": "durjoyekai100@gmail.com",
+    "address": "Diamond Plaza, Manikganj, 1800",
+    "hours": "Open daily, 8:00 AM \u2013 10:00 PM",
+    "mapQuery": "Diamond Plaza, Manikganj, 1800"
+  },
+  "plans": [
+    {
+      "name": "3 MONTHS",
+      "price": "4,000",
+      "period": "3 months",
+      "features": ["Full gym floor access", "Locker facility", "Free fitness assessment"],
+      "highlight": false
+    },
+    {
+      "name": "6 MONTHS",
+      "price": "6,000",
+      "period": "6 months",
+      "features": ["Everything in 3 Months", "1 free trainer consultation"],
+      "highlight": true
+    },
+    {
+      "name": "1 YEAR",
+      "price": "10,000",
+      "period": "12 months",
+      "features": ["Everything in 6 Months", "Best value per month", "Priority support"],
+      "highlight": false
+    }
+  ],
+  "trainers": [
+    {
+      "name": "Shamim Mia",
+      "role": "Strength & Conditioning Coach",
+      "bio": "District-level runner-up with 8+ years of coaching experience. Brings competitive-athlete discipline to every program.",
+      "specialties": ["Strength Training", "Conditioning", "Programming"]
+    },
+    {
+      "name": "Shahin Mia",
+      "role": "Body Transformation Coach",
+      "bio": "Expert in body mechanics and movement quality, with a track record of guiding members through full body transformations.",
+      "specialties": ["Body Mechanics", "Body Transformation", "Hypertrophy"]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — FITNESS FIRST GYM</title>
+<meta name="description" content="Contact FITNESS FIRST GYM, book a tour, or ask a question. Find us at Diamond Plaza, Manikganj.">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<meta property="og:title" content="Contact — FITNESS FIRST GYM">
+<meta property="og:description" content="Contact FITNESS FIRST GYM, book a tour, or ask a question. Find us at Diamond Plaza, Manikganj.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="grain"></div>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="brand-mark"></span><span data-bind="gymName">FITNESS FIRST GYM</span></a>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="trainers.html">Trainers</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" style="padding:80px 0 60px;">
+    <div class="wrap">
+      <div class="eyebrow">Contact</div>
+      <h1 class="display" style="font-size:clamp(40px,7vw,80px);">Let's talk <em>training.</em></h1>
+      <p class="lede">Questions, tours, or ready to sign up — send a message and a coach will get back to you directly.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:10px;">
+    <div class="wrap grid-2">
+
+      <div>
+        <div id="successMsg" class="success-msg">Message sent. A coach will get back to you shortly.</div>
+
+        <!--
+          Netlify Forms: this form is detected automatically at deploy time
+          because of data-netlify="true" + the hidden form-name field.
+          Submissions appear in Site settings → Forms in the Netlify dashboard,
+          and can be forwarded to email from there — no backend code needed.
+        -->
+        <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="contactForm">
+          <input type="hidden" name="form-name" value="contact">
+          <p style="display:none;"><label>Don't fill this out: <input name="bot-field"></label></p>
+
+          <div class="form-grid">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="field">
+              <label for="phone">Phone number</label>
+              <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div class="field full">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="field full">
+              <label for="interest">I'm interested in</label>
+              <select id="interest" name="interest">
+                <option>General question</option>
+                <option>Booking a free tour</option>
+                <option>Membership plans</option>
+                <option>Personal training</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required placeholder="Tell us what you're looking for..."></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="form-note">We usually reply within one business day.</p>
+        </form>
+      </div>
+
+      <div>
+        <div class="card" style="margin-bottom:24px;">
+          <h3 style="font-size:19px; margin-bottom:16px;">Find us</h3>
+          <ul style="display:flex; flex-direction:column; gap:14px; font-size:14.5px; color:var(--iron);">
+            <li><strong style="color:var(--chalk); display:block; font-size:12px; letter-spacing:0.05em; text-transform:uppercase; margin-bottom:4px;" class="mono">Address</strong><span data-bind="address">Diamond Plaza, Manikganj, 1800</span></li>
+            <li><strong style="color:var(--chalk); display:block; font-size:12px; letter-spacing:0.05em; text-transform:uppercase; margin-bottom:4px;" class="mono">Phone</strong><a data-bind="phone" href="#">01850089784</a></li>
+            <li><strong style="color:var(--chalk); display:block; font-size:12px; letter-spacing:0.05em; text-transform:uppercase; margin-bottom:4px;" class="mono">Email</strong><a data-bind="email" href="#">durjoyekai100@gmail.com</a></li>
+            <li><strong style="color:var(--chalk); display:block; font-size:12px; letter-spacing:0.05em; text-transform:uppercase; margin-bottom:4px;" class="mono">Hours</strong><span data-bind="hours">Open daily, 8:00 AM – 10:00 PM</span></li>
+          </ul>
+        </div>
+        <iframe class="map-frame" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Gym location map"></iframe>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand" style="margin-bottom:14px;"><span class="brand-mark"></span><span data-bind="gymName">FITNESS FIRST GYM</span></div>
+        <p style="max-width:36ch;">Strength and performance training in Manikganj. Built for people serious about getting stronger.</p>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li data-bind="address">Diamond Plaza, Manikganj, 1800</li>
+          <li data-bind="hours">Open daily, 8:00 AM – 10:00 PM</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a data-bind="phone" href="#">01850089784</a></li>
+          <li><a data-bind="email" href="#">durjoyekai100@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-bind="year">2026</span> <span data-bind="gymName">FITNESS FIRST GYM</span></span>
+      <span><a href="admin/index.html">Staff login</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+// Progressive enhancement: submit via fetch so we can show an inline
+// success message instead of a full page redirect. Falls back to a
+// normal Netlify form post if JS is disabled.
+const form = document.getElementById('contactForm');
+form.addEventListener('submit', function(e){
+  e.preventDefault();
+  const data = new FormData(form);
+  fetch('/', {
+    method: 'POST',
+    headers: {'Content-Type':'application/x-www-form-urlencoded'},
+    body: new URLSearchParams(data).toString()
+  }).then(()=>{
+    document.getElementById('successMsg').classList.add('show');
+    form.reset();
+    form.style.display = 'none';
+  }).catch(()=>{
+    form.submit(); // fallback to normal POST
+  });
+});
+</script>
+</body>
+</html>
